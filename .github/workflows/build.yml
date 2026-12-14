@@ -12,9 +12,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
-      - run: unzip -o amar-keyboard.zip
+      - run: unzip -o bornokotha-keyboard.zip
       - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: amar-keyboard-apk
+          name: bornokotha-keyboard-apk
           path: app/build/outputs/apk/debug/app-debug.apk
